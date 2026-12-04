@@ -14,9 +14,19 @@ Needs Python 3.9+ and the `claude` CLI on the machine.
 
 ## Skills
 
-- `/daily-review:setup` install, change or remove the daily schedule
+- `/daily-review:setup` install or change the daily schedule
+- `/daily-review:uninstall` remove the daily schedule and, if you want, the data
 - `/daily-review:run` run a review now
 - `/daily-review:apply` walk through the latest report, check each cause, apply what you approve
+
+## Uninstall
+
+1. Run `/daily-review:uninstall`. It removes the daily job and asks before it deletes anything else.
+2. Run `/plugin uninstall daily-review`. Do this last. The script path goes away with the plugin.
+
+By hand: `python3 <plugin path>/scripts/schedule.py uninstall`.
+
+The data folder `~/.claude-daily-review` stays unless you delete it. Reports may hold private data. To delete: `rm -rf ~/.claude-daily-review`.
 
 ## How it works
 

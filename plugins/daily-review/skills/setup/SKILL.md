@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Install, change or remove the daily schedule for the review. Run once after installing the plugin.
+description: Install or change the daily schedule for the review. Run once after installing the plugin.
 disable-model-invocation: true
 ---
 
@@ -19,4 +19,4 @@ Set up the daily review schedule. Use `python3`; on Windows use `python`.
 4. Run `schedule.py status` and show the result.
 5. Prove it works: run `python3 ~/.claude-daily-review/bin/review.py --dry-run`. It builds the digest and sends nothing. Show the session count.
 6. Tell the user about `config.json` (optional keys: `hours`, `profiles`, `claude_config_dir`, `claude_bin`, `redact_terms`, `extra_instructions`, `max_proposals`, `notify`). Suggest `redact_terms` for company or client names.
-7. To remove: `schedule.py uninstall`. It leaves `~/.claude-daily-review` (reports may hold private data). Run `install` again after a plugin update to refresh the copied scripts.
+7. To remove: `/daily-review:uninstall`. It leaves `~/.claude-daily-review` (reports may hold private data). Run `install` again after a plugin update to refresh the copied scripts.
