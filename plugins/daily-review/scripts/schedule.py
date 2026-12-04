@@ -117,7 +117,12 @@ def install(time, dry):
     path_env = os.environ.get("PATH", "")  # npm-installed claude needs node on PATH
     osn = platform.system()
     if osn == "Darwin":
-        plist = {"Label": LABEL, "ProgramArguments": cmd,
+        launcher = data_dir() / "bin" / "claude-daily-review"  # macOS shows this name, not "python3.x", in Login Items
+        print(f"write {launcher}")
+        if not dry:
+            launcher.write_text("#!/bin/sh\nexec " + " ".join(shlex.quote(c) for c in cmd) + "\n", encoding="utf-8")
+            launcher.chmod(0o755)
+        plist = {"Label": LABEL, "ProgramArguments": [str(launcher)],
                  "StartCalendarInterval": {"Hour": h, "Minute": m},
                  "EnvironmentVariables": {"PATH": path_env},
                  "StandardOutPath": str(log / "review.log"), "StandardErrorPath": str(log / "review.err")}
