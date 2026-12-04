@@ -5,7 +5,7 @@ Daily review of your Claude Code sessions. A scheduled job reads the last 24 hou
 ## Install
 
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add rimbener/hlaura-claude-plugins
 /plugin install daily-review@hlaura-claude-plugins
 /daily-review:setup
 ```

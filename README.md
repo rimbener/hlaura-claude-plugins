@@ -7,7 +7,7 @@ One marketplace, several plugins.
 | [daily-review](plugins/daily-review) | Daily review of your Claude Code sessions with approved fixes |
 
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add rimbener/hlaura-claude-plugins
 /plugin install daily-review@hlaura-claude-plugins
 ```
 
