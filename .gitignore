@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.claude-daily-review/
+reports/
+logs/
+state.json
+config.json
+.unread
+*.tmp

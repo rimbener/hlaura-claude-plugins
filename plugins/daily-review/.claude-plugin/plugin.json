@@ -1,0 +1,15 @@
+{
+  "name": "daily-review",
+  "version": "0.1.0",
+  "description": "Daily review of your Claude Code sessions. Proposes CLAUDE.md rules, skills and fixes. You approve each one.",
+  "license": "MIT",
+  "keywords": [
+    "review",
+    "productivity",
+    "claude-md",
+    "scheduler"
+  ],
+  "author": {
+    "name": "Hernán Laura"
+  }
+}

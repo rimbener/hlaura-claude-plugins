@@ -1,0 +1,14 @@
+{
+  "name": "hlaura-claude-plugins",
+  "owner": {
+    "name": "Hernán Laura"
+  },
+  "plugins": [
+    {
+      "name": "daily-review",
+      "source": "./plugins/daily-review",
+      "description": "Daily review of your Claude Code sessions. Proposes CLAUDE.md rules, skills and fixes. You approve each one."
+    }
+  ],
+  "description": "Small plugins for Claude Code workflows."
+}
